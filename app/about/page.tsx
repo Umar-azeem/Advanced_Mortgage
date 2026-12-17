@@ -3,17 +3,7 @@ import Link from 'next/link'
 import { Button } from '@/components/Button'
 import { Phone, Mail, MapPin } from 'lucide-react'
 import { Hero } from '@/components/Hero'
-// import LoanPrograms from ''
-import {
-  Home,
-  TrendingUp,
-  RefreshCw,
-  Shield,
-  Award,
-  Building2,
-  Landmark,
-  ArrowUpRight,
-} from 'lucide-react'
+import { ArrowUpRight,} from 'lucide-react'
 import LoanPrograms from '../components/LoanPrograms'
 
 export const metadata = { title: 'About Us | Advanced Mortgage LLC' }
@@ -79,7 +69,6 @@ export default function AboutPage() {
         </p>
       </section>
 
-      {/* Mission Section */}
       <section className="bg-card">
         <div className="mx-auto grid max-w-7xl gap-16 px-5 py-16 lg:grid-cols-2 lg:px-8 lg:py-24">
           <div>
